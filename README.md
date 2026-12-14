@@ -30,4 +30,11 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" title="Docker"/>
 </p>
 
+### 📈 Contributions
 
+<a href="https://github.com/swz22/contribution-merge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swz22/swz22/output/contributions-dark.svg">
+    <img alt="GitHub contributions across my personal and work accounts" src="https://raw.githubusercontent.com/swz22/swz22/output/contributions-light.svg">
+  </picture>
+</a>
