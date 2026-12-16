@@ -31,7 +31,7 @@
 
 ### 📈 Contributions
 
-<a href="https://github.com/swz22/contribution-merge">
+<a href="https://swz22.github.io/swz22/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swz22/swz22/output/contributions-dark.svg">
     <img alt="GitHub contributions across my personal and work accounts" src="https://raw.githubusercontent.com/swz22/swz22/output/contributions-light.svg">
