@@ -2,7 +2,7 @@ name: Contribution card
 
 on:
   schedule:
-    - cron: "23 6 * * *" # every day at 06:23 UTC
+    - cron: "23 */4 * * *" # every 4 hours (00:23, 04:23, 08:23 … UTC); GitHub may start runs late
   workflow_dispatch: # adds a "Run workflow" button for on-demand updates
 
 permissions:
